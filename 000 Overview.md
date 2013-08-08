@@ -74,4 +74,23 @@ All you need to start working with Script.NET is to add reference to Scripting.S
 
     s.Execute();
 
+### Example 3 ###
+Bubble sort in S#:
+
+    a=[17, 0, 5, 3,1, 2, 55];
+
+    for (i=0; i < a.Length; i=i+1)
+     for (j=i+1; j <  a.Length; j=j+1)
+      if (a[i] > a[j] )
+      {
+       temp = a[i]; 
+       a[i] = a[j];
+       a[j] = temp;
+      }
+
+    s = 'Results:';
+    for (i=0; i < a.Length; i++)
+      s = s + ',' + a[i];
+    MessageBox.Show(s); 
+
 The best way to start using Script.NET is to watch following [getting started](http://www.protsyk.com/scriptdotnet/video/l1-getting-started.avi) video.
