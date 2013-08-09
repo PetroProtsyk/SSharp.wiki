@@ -8,7 +8,7 @@ The purpose of Script Scope is to resolve names:
 
 Script scopes forms tree hierarchy:
 
-![](scopes.gif)
+![](004 Runtime/scopes.gif)
 
 There are different types of scopes: local, function scope, using statement scope, and events scope. All of them are used to resolve names: either variable's,type's,function's name or method's and properties' names in of certain object in case of using statement. It is possible to inherit and implement a Scope class to introduce custom behavior of name resolution.
 

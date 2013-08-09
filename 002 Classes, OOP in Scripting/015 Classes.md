@@ -1,6 +1,7 @@
 # Classes #
 
 S# is not object-oriented language, however it is possible to emulated classes using property bags.
+
 Function definition is a first class object in S#, which means it may be associated with a variable name, thus allowing to introduce functional logic as a part of property bag. Consider following example:
 
     v = [
@@ -12,7 +13,7 @@ Function definition is a first class object in S#, which means it may be associa
         ];
     l = v.length();
 
-In the given example variable length associated with anonymous function. This function calculates length of vector v. To get access to properties defined within current property bag, a function definition may use reserved name "me" (it is similar to C# this).
+In the given example variable named 'length' is associated with anonymous function. This function calculates the length of the vector v. To get access to properties defined within current property bag, a function definition may use reserved name "me" (it is similar to C# this).
 
 Here is yet more comprehensive example which shows implementation of 3x3 matrix class and matrix product function:
 
