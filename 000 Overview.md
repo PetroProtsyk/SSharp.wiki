@@ -49,6 +49,14 @@ The idea of Script .NET was born 17 September 2007.
 * 14 April 2008, The work on this help file started. 
 * 06 October 2010, Version 3.0 beta for .NET 4 platform
 
+## Publications ##
+
+* Run-time verification in Script.NET, TAAPSD'08 Conference
+* Composition-Nominative Approach in Script.NET (in Russian, Edited)
+* Presentation about Script.NET (ukr)
+* Program verification using CNLS
+* Script.NET mentioned in Roman Ivantsov's talk on "Lang .NET Symposium 2009" about Irony compiler kit.
+
 ## Getting Started ##
 
 All you need to start working with Script.NET is to add reference to Scripting.SSharp.dll, 
@@ -92,5 +100,15 @@ Bubble sort in S#:
     for (i=0; i < a.Length; i++)
       s = s + ',' + a[i];
     MessageBox.Show(s); 
+
+### Example 4 ###
+Factorial, recursive functions:
+
+    function factorial(n){
+      if (n==1) return 1;
+      else return n*factorial(n-1);
+    }
+    
+    factorial(5);
 
 The best way to start using Script.NET is to watch following [getting started](http://www.protsyk.com/scriptdotnet/video/l1-getting-started.avi) video.
