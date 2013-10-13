@@ -8,4 +8,4 @@ The following names are reserved words in the context of function definitions:
  
 * `clear` – clears all variables in context; (**Obsolete**)
 
-* `array`- creates typed array of objects; (See Arrays topic)
+* `array`- creates typed array of objects; (See [Arrays](005 Arrays) topic)
