@@ -31,8 +31,6 @@ With respect to the DLR and languages like IronPython, S# is:
 * Expressions and scripts can be sent across the wire and executed on a remote machine;
 * Weakly-typed as IronPython/IronRuby for .NET
 
-Script.NET may be tested on-line: [http://www.protsyk.com/scriptdotnet/runcode.html Test Now]. 
-
 ## History ##
 
 The idea of Script .NET was born 17 September 2007.
@@ -42,9 +40,9 @@ The idea of Script .NET was born 17 September 2007.
 * 21 October – WikiPedia article. 
 * 19-20 Script.NET has been announced on Microsoft community forums and Google groups. 
 * 22 October, CodePlex project had been launched. 
-* 17 January 2008, [http://protsyk.com/cms/?p=152 DLR implementation] of the language started. 
-* 07 February 2008, [http://protsyk.com/cms/?p=152 The First working prototype of DLR MyL] released. 
-* 22 February 2008, Script.NET grammar was implemented with [http://www.codeproject.com/KB/recipes/Irony.aspx Irony]. 
+* 17 January 2008, DLR implementation of the language started. 
+* 07 February 2008, The First working prototype of DLR MyL released. 
+* 22 February 2008, Script.NET grammar was implemented with [Irony](https://irony.codeplex.com/). 
 * 27 March 2008, Script.NET run-time was ported on Irony platform. 
 * 14 April 2008, The work on this help file started. 
 * 06 October 2010, Version 3.0 beta for .NET 4 platform
@@ -110,5 +108,3 @@ Factorial, recursive functions:
     }
     
     factorial(5);
-
-The best way to start using Script.NET is to watch following [getting started](http://www.protsyk.com/scriptdotnet/video/l1-getting-started.avi) video.
